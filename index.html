@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Australian Citizenship Test Practice 2025 | Free Practice Questions</title>
+  <meta name="description" content="Free Australian Citizenship Test practice questions for 2025. Study Mode and timed Practice Test with 50 official-style questions based on Our Common Bond. Pass first time!" />
+  <meta name="keywords" content="Australian citizenship test, citizenship test practice, citizenship test 2025, Our Common Bond, Australia civics, citizenship quiz" />
+  <meta name="author" content="DarnOsint" />
+  <meta property="og:title" content="Australian Citizenship Test Practice 2025 | Free Practice Questions" />
+  <meta property="og:description" content="Free Australian Citizenship Test practice questions. 50 official-style questions, Study Mode and Practice Test. Pass first time!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://DarnOsint.github.io/australia-citizenship-test-practice" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇦🇺</text></svg>" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-flag">🇦🇺</div>
+      <div class="header-text">
+        <h1>Australian Citizenship Test Practice</h1>
+        <p class="header-sub">2025 Edition &mdash; Based on <em>Our Common Bond</em></p>
+      </div>
+    </div>
+  </header>
+
+  <!-- HOME SCREEN -->
+  <main id="screen-home" class="screen active">
+    <div class="card home-card">
+      <h2>Welcome!</h2>
+      <p class="intro-text">
+        Prepare for your Australian Citizenship Test with <strong>50 official-style questions</strong>
+        covering Australian history, values, government, symbols, and your rights and responsibilities.
+      </p>
+
+      <div class="mode-grid">
+        <div class="mode-card" id="btn-study">
+          <div class="mode-icon">📖</div>
+          <h3>Study Mode</h3>
+          <p>Browse all 50 questions with answers and full explanations at your own pace.</p>
+          <button class="btn btn-secondary">Start Studying</button>
+        </div>
+        <div class="mode-card" id="btn-test">
+          <div class="mode-icon">✅</div>
+          <h3>Practice Test</h3>
+          <p>20 random questions. You need 15/20 (75%) to pass — just like the real test.</p>
+          <button class="btn btn-primary">Start Test</button>
+        </div>
+      </div>
+
+      <div class="info-banner">
+        <span class="info-icon">ℹ️</span>
+        <span>The real citizenship test has 20 questions. You must score at least 15/20 (75%) to pass.</span>
+      </div>
+
+      <div class="donate-box">
+        <p>💖 <strong>This tool is 100% free.</strong> If it helped you, please consider a small donation:</p>
+        <div class="donate-addresses">
+          <div class="donate-row">
+            <span class="donate-label">BTC:</span>
+            <code class="donate-addr">bc1pzwa89e05x3ym25729tdduc0t77ktpe2xf24mwlw6ryamx3dz6v9q478eul</code>
+          </div>
+          <div class="donate-row">
+            <span class="donate-label">SOL:</span>
+            <code class="donate-addr">DScse4Skd1JpW3sc7RrdMeJdZVkUpXw6X98B28Uv9Gmp</code>
+          </div>
+        </div>
+        <p class="donate-thanks">Your support keeps this project free for everyone. Thank you! 🙏</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- STUDY MODE SCREEN -->
+  <main id="screen-study" class="screen">
+    <div class="top-bar">
+      <button class="btn btn-ghost" id="study-back">← Back</button>
+      <span class="top-bar-title">Study Mode</span>
+      <span class="study-counter" id="study-counter">0 / 50</span>
+    </div>
+
+    <div id="study-list" class="study-list"></div>
+  </main>
+
+  <!-- PRACTICE TEST SCREEN -->
+  <main id="screen-test" class="screen">
+    <div class="top-bar">
+      <button class="btn btn-ghost" id="test-quit">✕ Quit</button>
+      <span class="top-bar-title">Practice Test</span>
+      <span class="test-score-live" id="test-score-live">Score: 0</span>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <div class="progress-label" id="progress-label">Question 1 of 20</div>
+    </div>
+
+    <div class="card test-card" id="test-card">
+      <p class="question-number" id="q-number">Q1</p>
+      <p class="question-text" id="q-text"></p>
+      <div class="options-grid" id="options-grid"></div>
+      <div class="feedback-box hidden" id="feedback-box">
+        <div class="feedback-icon" id="feedback-icon"></div>
+        <div class="feedback-content">
+          <p class="feedback-verdict" id="feedback-verdict"></p>
+          <p class="feedback-explanation" id="feedback-explanation"></p>
+        </div>
+      </div>
+      <button class="btn btn-primary btn-next hidden" id="btn-next">Next Question →</button>
+    </div>
+  </main>
+
+  <!-- RESULTS SCREEN -->
+  <main id="screen-result" class="screen">
+    <div class="card result-card">
+      <div class="result-badge" id="result-badge"></div>
+      <h2 id="result-title"></h2>
+      <div class="result-score-wrap">
+        <div class="result-score-big" id="result-score-big"></div>
+        <div class="result-score-label">out of 20</div>
+      </div>
+      <div class="result-breakdown" id="result-breakdown"></div>
+      <p class="result-message" id="result-message"></p>
+      <div class="result-buttons">
+        <button class="btn btn-primary" id="btn-retry">Try Again</button>
+        <button class="btn btn-secondary" id="btn-home">Home</button>
+      </div>
+      <div class="donate-box small">
+        <p>💖 Found this helpful? <strong>Support the project:</strong></p>
+        <div class="donate-addresses">
+          <div class="donate-row">
+            <span class="donate-label">BTC:</span>
+            <code class="donate-addr small">bc1pzwa89e05x3ym25729tdduc0t77ktpe2xf24mwlw6ryamx3dz6v9q478eul</code>
+          </div>
+          <div class="donate-row">
+            <span class="donate-label">SOL:</span>
+            <code class="donate-addr small">DScse4Skd1JpW3sc7RrdMeJdZVkUpXw6X98B28Uv9Gmp</code>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Practice resource based on <em>Our Common Bond</em> &mdash; the official Australian citizenship test study guide.</p>
+    <p>Not affiliated with the Australian Government. &copy; 2025 <a href="https://github.com/DarnOsint" target="_blank" rel="noopener">DarnOsint</a> &mdash; MIT License</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
